@@ -2,13 +2,6 @@
 
 A **production-grade** Retrieval-Augmented Generation (RAG) API — upload documents (PDF, TXT, MD) or paste text, then ask questions in natural language. Powered by **ChromaDB** for vector search and **Ollama** for local LLM inference. **Zero external API keys required.**
 
-![CI](https://img.shields.io/github/actions/workflow/status/amori27/document-intelligence-api/ci.yml?branch=main&style=flat-square&label=CI)
-![Python](https://img.shields.io/badge/Python-3.12-blue?style=flat-square&logo=python)
-![FastAPI](https://img.shields.io/badge/FastAPI-0.115-009688?style=flat-square)
-![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?style=flat-square&logo=docker)
-![Tests](https://img.shields.io/badge/Tests-40%2B-brightgreen?style=flat-square)
-![License](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)
-
 ---
 
 ## Features
