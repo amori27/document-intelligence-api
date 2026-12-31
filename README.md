@@ -1,6 +1,6 @@
 # Document Intelligence API
 
-A **production-grade** Retrieval-Augmented Generation (RAG) API — upload documents (PDF, TXT, MD) or paste text, then ask questions in natural language. Powered by **ChromaDB** for vector search and **Ollama** for local LLM inference. **Zero external API keys required.**
+A Retrieval-Augmented Generation (RAG) API — upload documents (PDF, TXT, MD) or paste text, then ask questions in natural language. Powered by **ChromaDB** for vector search and **Ollama** for local LLM inference. **Zero external API keys required.**
 
 ---
 

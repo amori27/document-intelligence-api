@@ -34,7 +34,7 @@ app = FastAPI(
     title=settings.app_name,
     version=settings.app_version,
     description=(
-        "A production-grade Retrieval-Augmented Generation (RAG) API. "
+        "A Retrieval-Augmented Generation (RAG) API. "
         "Upload PDFs, text files, or paste content — then ask questions "
         "in natural language. Powered by ChromaDB for vector search and "
         "Ollama for local LLM inference. Zero external API keys required."
